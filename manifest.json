@@ -1,0 +1,9 @@
+{
+	"id": "inkleaf",
+	"name": "Inkleaf",
+	"version": "0.1.0",
+	"minAppVersion": "1.16.0",
+	"description": "Draw and write on PDFs and notes, complete LaTeX commands while typing and reuse notes as templates.",
+	"author": "Inkleaf contributors",
+	"isDesktopOnly": false
+}
